@@ -58,8 +58,6 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-Sidosryhmäkuva tähän...
-
 * [Asiakasprofiili 1](Asiakasprofiili1)
 * [Asiakasprofiili 2](Asiakasprofiili2)
 * [Asiakasprofiili 3](Asiakasprofiili3)
