@@ -4,7 +4,7 @@
 
   * Ålle
   * 24 vuotias jamkin opiskelija
-  * Opiskelee jamkissa kolmatta vuotta. Laiska. Tehnyt muutamia vertaisarvioita. Opinnäytetyö pikkuhiljaa aloitteilla.
+  * Opiskelee jamkissa viidettä vuotta. Laiska. Tehnyt muutamia vertaisarvioita. Opinnäytetyö pikkuhiljaa aloitteilla.
 
 
 ### Ryhmä/segmentti:
