@@ -1,6 +1,6 @@
 # Profiili 1
 
-![](http://student.labranet.jamk.fi/~K1661/ohjelmistosuunnittelujatestaus/jepa.png)
+![](https://jesse.siekkiset.net/kuvat/mie.png)
 
   * Jepa
   * Opiskelija 23v
