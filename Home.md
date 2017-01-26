@@ -7,7 +7,7 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](https://jesse.siekkiset.net/kuvat/mie.jpg)
+![](https://jesse.siekkiset.net/kuvat/mie.png)
 
 
 ### Tiedot
