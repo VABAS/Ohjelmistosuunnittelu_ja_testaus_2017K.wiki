@@ -18,10 +18,22 @@
 * [Lähteet]()
 
 ## Johdatus
-
+Tavoitteena on kehittää opinnäytetyön **arviointiin** alusta, joka osaltaan sekä
+helpottaa että yhdenmukaistaa arviointiprosessia. Palvelun tilaajan mukaan
+nykyinen paperisiin lomakkeisiin pohjautuva prosessi on liian hankala ja on
+omiaan aiheuttamaan vaihtelevia toimintatapoja arvostelussa.
 
 ### Palvelukuvaus
-
+Toteutettavan palvelun on tarkoitus toimia WEB-selaimella, jotta käytön kynnys
+olisi mahdollisimman matala ja aikaisemmin mainittujen paperisten lomakkeiden
+käyttäminen saataisiin minimiinsä. Palvelu tarjoaa opinnäytetyön ohjaajalle
+helpon kokonaiskuvan arvioinnin edistymisestä sen eri vaiheissa ja arvioinnin
+päättyessä standardimallisen dokumentin arvioinnin tuloksista. Käyttäjien
+identikoiminen toteutaan järjestelmän käyttäjätunnuksilla, mutta käyttäjä on
+mahdollista valtuuttaa myös ulkoisella autentikoinnilla (saml tai vast.).
+Yksittäisiä arvioitsijoita on myös mahdollista kutsua suorittamaan omat
+toimenpiteensä vaikkapa sähköpostitse kertakäyttöisten linkkien avulla,
+jolloin muuta autentikointia ei tarvita.
 
 ### Vaatimusmäärittelytyön tilaaja
 
