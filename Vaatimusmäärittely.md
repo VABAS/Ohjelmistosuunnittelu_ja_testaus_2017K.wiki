@@ -59,7 +59,7 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 ![Sidosryhmäkuva](https://github.com/VABAS/Ohjelmistosuunnittelu_ja_testaus_2017K/blob/master/sidosryhma.png)
 
 ## Asiakaspolku (Customer Journey)
-
+![Asiakaspolku](https://github.com/VABAS/Ohjelmistosuunnittelu_ja_testaus_2017K/blob/master/customer_journey.png)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
