@@ -44,7 +44,9 @@ jolloin muuta autentikointia ei tarvita.
 
 
 ## Asiakastarina
-
+Järjestelmän pääasiakas on opiskelija joka tekee opinnäytettä. Hän aloittaa arviointijärjestelmän käyttämisen kun saa
+työnsä sellaiseen vaiheeseen, että se voitaisiin hänen mielestään arvioida. Tässä vaiheessa hän syöttää työnsä
+järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palauttaa työn tarvittaessa takaisin työstövaiheeseen. Jossain vaiheessa ohjaaja siirtää työn arviointitilaan ja kutsuu tarvittaessa muut arvioitsijat järjestelmään. Kun kaikki arvioitsijat ovat hoitaneet arviointinsa, koostaa ohjaaja arvioinnin ja siirtää työn arvioiduksi jolloin arviointi tulee näkyviin opiskelijalle.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
