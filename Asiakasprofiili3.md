@@ -3,10 +3,12 @@
 ![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
 
   * Ålle
-  * 24 vuotias jamkin opiskelija
+  * 24 vuotias JAMK:n opiskelija
   * Opiskelee jamkissa viidettä vuotta. Laiska. Tehnyt muutamia vertaisarvioita. Opinnäytetyö pikkuhiljaa aloitteilla.
+  * Peruskäyttäjä tietokoneen kanssa. Jos ei heti toimi niin ei jaksa.
 
 
 ### Ryhmä/segmentti:
 
-Opparin tekijä ja vertaisarvioija.
+ - Opparin tekijä
+ - Vertaisarvioija
