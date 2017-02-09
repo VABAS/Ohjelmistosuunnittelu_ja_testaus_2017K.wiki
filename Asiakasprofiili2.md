@@ -5,7 +5,10 @@
   * Jansq
   * 46 vuotias asiantuntijaopettaja.
   * On ollut asiantuntijan ja opettajan tehtävissä reilusti toistakymmentä vuotta. Ohjannut kymmeniä opinnäytetöitä. Hyviä ja vähemmän hyviä...
+  * Kankea tietokoneen käyttäjä
 
 ### Ryhmä:
 
-opettaja/ohjaaja/arvioija
+ - Opettaja
+ - Ohjaaja
+ - Arvioija
