@@ -64,20 +64,9 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
  * Arvioinnissa voi olla kerrallaan yksi versio
- * Työn ohjaaja (käyttäjätili) voi
-   * pudottaa työn pois arvioinnista
-   * nostaa sen arviointiin
- * Työn ohjaaja voi kutsua arvioijan
-   * järjestelmän käyttäjätunnusten perusteella
-   * sähköpostiosoitteen perusteella
  * Arvioijien minimi määrä määritellään palvelun konfiguraatiossa
  * Arvioijien maksimi määrä määritellään palvelun konfiguraatiossa
- * Arvioija voi tarkastella työtä myös käyttäjäkohtaisen linkin takaa ilman autentikointia
- * Arvioija voi arvioida työn myös käyttäjäkohtaisen linkin takaa ilman autentikointia
- * Työn ohjaaja voi tarkastella arvioinnin edistymistä arvioijakohtaisesti
- * Opiskelija näkee arvioinnin tilana kesken/arviointi tehty/arvosana annettu
- * Ohjaaja voi koostaa arvioinnin kun kaikki arvioijat ovat arvostellee työn
- * Opiskelija saa ilmoituksen arvioinnin valmistumisesta sähköpostitse
+ * Opiskelija näkee arvioinnin tilana kesken/arviointi tehty/arvosana annettu kun työ on syötetty arviointiin
  * Käyttöliittymän suunnittelussa on huomioitava värisokeat
 
 
@@ -86,7 +75,17 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-
+ * Työn ohjaaja (käyttäjätili) voi
+   * pudottaa työn pois arvioinnista
+   * nostaa sen arviointiin
+ * Työn ohjaaja voi kutsua arvioijan
+   * järjestelmän käyttäjätunnusten perusteella
+   * sähköpostiosoitteen perusteella
+ * Arvioija voi tarkastella työtä myös käyttäjäkohtaisen linkin takaa ilman autentikointia
+ * Arvioija voi arvioida työn myös käyttäjäkohtaisen linkin takaa ilman autentikointia
+ * Työn ohjaaja voi tarkastella arvioinnin edistymistä arvioijakohtaisesti
+ * Ohjaaja voi koostaa arvioinnin kun kaikki arvioijat ovat arvostellee työn
+ * Opiskelija saa ilmoituksen arvioinnin valmistumisesta sähköpostitse
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
