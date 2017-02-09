@@ -78,6 +78,7 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
  * Opiskelija näkee arvioinnin tilana kesken/arviointi tehty/arvosana annettu
  * Ohjaaja voi koostaa arvioinnin kun kaikki arvioijat ovat arvostellee työn
  * Opiskelija saa ilmoituksen arvioinnin valmistumisesta sähköpostitse
+ * Käyttöliittymän suunnittelussa on huomioitava värisokeat
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
@@ -85,13 +86,7 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
