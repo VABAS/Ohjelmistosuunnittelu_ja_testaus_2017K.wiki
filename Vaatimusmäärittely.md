@@ -63,14 +63,21 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
+ * Arvioinnissa voi olla kerrallaan yksi versio
+ * Työn ohjaaja (käyttäjätili) voi
+   * pudottaa työn pois arvioinnista
+   * nostaa sen arviointiin
+ * Työn ohjaaja voi kutsua arvioijan
+   * järjestelmän käyttäjätunnusten perusteella
+   * sähköpostiosoitteen perusteella
+ * Arvioijien minimi määrä määritellään palvelun konfiguraatiossa
+ * Arvioijien maksimi määrä määritellään palvelun konfiguraatiossa
+ * Arvioija voi tarkastella työtä myös käyttäjäkohtaisen linkin takaa ilman autentikointia
+ * Arvioija voi arvioida työn myös käyttäjäkohtaisen linkin takaa ilman autentikointia
+ * Työn ohjaaja voi tarkastella arvioinnin edistymistä arvioijakohtaisesti
+ * Opiskelija näkee arvioinnin tilana kesken/arviointi tehty/arvosana annettu
+ * Ohjaaja voi koostaa arvioinnin kun kaikki arvioijat ovat arvostellee työn
+ * Opiskelija saa ilmoituksen arvioinnin valmistumisesta sähköpostitse
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
