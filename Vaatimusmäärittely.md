@@ -63,11 +63,6 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
- * Arvioinnissa voi olla kerrallaan yksi versio
- * Arvioijien minimi määrä määritellään palvelun konfiguraatiossa
- * Arvioijien maksimi määrä määritellään palvelun konfiguraatiossa
- * Opiskelija näkee arvioinnin tilana kesken/arviointi tehty/arvosana annettu kun työ on syötetty arviointiin
- * Käyttöliittymän suunnittelussa on huomioitava värisokeat
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
@@ -75,14 +70,18 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
+ * Opiskelija voi vaihtaa arvioinnissa olevaa versiota jos ohjaaja ei ole nostanut työtä arviointiin
  * Työn ohjaaja (käyttäjätili) voi
    * pudottaa työn pois arvioinnista
    * nostaa sen arviointiin
  * Työn ohjaaja voi kutsua arvioijan
    * järjestelmän käyttäjätunnusten perusteella
    * sähköpostiosoitteen perusteella
+ * Työn ohjaaja voi asettaa arvioinneille takarajan
  * Arvioija voi tarkastella työtä myös käyttäjäkohtaisen linkin takaa ilman autentikointia
  * Arvioija voi arvioida työn myös käyttäjäkohtaisen linkin takaa ilman autentikointia
+ * Arvioinnin voi tallentaa luonnoksena
+ * Arvioija ei voi muuttaa arviota kun se on tallennettu valmistuneeksi
  * Työn ohjaaja voi tarkastella arvioinnin edistymistä arvioijakohtaisesti
  * Ohjaaja voi koostaa arvioinnin kun kaikki arvioijat ovat arvostellee työn
  * Opiskelija saa ilmoituksen arvioinnin valmistumisesta sähköpostitse
@@ -90,44 +89,26 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-
-### Suorituskyky? (Performance)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-
-### Luotettavuus?
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+ * Arvioinnissa voi olla kerrallaan yksi versio
+ * Opiskelija näkee arvioinnin tilana kesken/arviointi tehty/arvosana annettu kun työ on syötetty arviointiin
+ * Arvioijien minimi määrä määritellään palvelun konfiguraatiossa
+ * Arvioijien maksimi määrä määritellään palvelun konfiguraatiossa
+ * Arvioijien täsmällinen määrä on määriteltävissä työkohtaisesti
+ * Arviointiasteikko määritellään palvelun konfiguraatiossa
+ * Arviointikriteerit määritellään palvelun konfiguraatiossa
+ * Arvioinnin osa-alueet määritellään palvelun konfiguraatiossa
+ * Arvioinnin painotukset määritellään palvelun konfiguraatiossa
 
 
 ### Tietoturva?
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+ * Arviointilinkkien on oltava niin satunnaisia, ettei kolmas osapuoli voi niitä arvata
+ * Kaikki palvelun elementit on tarjottava suojatun yhteyden yli
+
 
 ### Käytettävyys
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+ * Käyttöliittymän suunnittelussa on huomioitava värisokeat
 
 
 ## Palvelu MockUp-prototyyppi
