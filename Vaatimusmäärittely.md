@@ -74,7 +74,7 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
-
+![](https://github.com/VABAS/Ohjelmistosuunnittelu_ja_testaus_2017K/blob/master/use_case.png)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
