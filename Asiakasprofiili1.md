@@ -8,4 +8,5 @@
 
 ## Ryhmä
 
-Ihanneopiskelija. Vetää 5/5 joka tehtävästä.
+ - Ihanneopiskelija. Vetää 5/5 joka tehtävästä.
+ - __Pääasiakasryhmä__ (opinnäytettä suorittava opiskelija)
