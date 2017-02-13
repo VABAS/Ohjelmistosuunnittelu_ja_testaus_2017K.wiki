@@ -74,6 +74,7 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
  * Työn ohjaaja (käyttäjätili) voi
    * pudottaa työn pois arvioinnista
    * nostaa sen arviointiin
+ * Työtä ei voi nostaa arviointiin, jos kypsyysnäytettä ei ole merkitty tehdyksi
  * Työn ohjaaja voi kutsua arvioijan
    * järjestelmän käyttäjätunnusten perusteella
    * sähköpostiosoitteen perusteella
@@ -103,12 +104,15 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 ### Tietoturva?
 
  * Arviointilinkkien on oltava niin satunnaisia, ettei kolmas osapuoli voi niitä arvata
+ * Järjestelmän käyttäjätilien salasanojen monimutkaisuusvaatimus on oltava konfiguroitavissa
+ * Järjestelmän on osattava tunnistaa ja suodattaa 'bruteforce'-hyökkäykset
+ * Käyttäjätili on voitava konfiguroida lukkiutumaan kun salasana arvataan väärin X-kertaa
  * Kaikki palvelun elementit on tarjottava suojatun yhteyden yli
 
 
 ### Käytettävyys
 
- * Käyttöliittymän suunnittelussa on huomioitava värisokeat
+ * Käyttöliittymässä on huomioitava värisokeat
 
 
 ## Palvelu MockUp-prototyyppi
