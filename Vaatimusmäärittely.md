@@ -117,6 +117,7 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 
 ## Palvelu MockUp-prototyyppi
 
+[Linkki prototyyppiin](https://ninjamock.com/s/9449H)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
