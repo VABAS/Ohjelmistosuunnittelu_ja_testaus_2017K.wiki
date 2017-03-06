@@ -63,7 +63,7 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 * [Syötä työ arviointiin](Syötä työ arviointiin)
 * [Arvioi kypsyysnäyte](Arvioi kypsyysnäyte)
 * [Palauta työ työstöön](Palauta työ työstöön)
-* [Kutsu arvioitsijat](Kutsu arvioitsijat)
+* [Kutsu arvioijat](Kutsu arvioijat)
 * [Tee arviointi](Tee arviointi)
 * [Ohjaa arviointia](Ohjaa arviointia)
 * [Koosta arviointi](Koosta arviointi)
