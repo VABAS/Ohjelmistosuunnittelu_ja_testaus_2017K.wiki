@@ -124,6 +124,13 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 | [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 
+| Ominaisuus | Prioriteetti | Muuta |
+| :-: | :-: | :-: |
+| [Työn syöttäminen](ominaisuus-01.md) | 2 | |
+| [Työn katselu](ominaisuus-02.md) | 2 | |
+| [Arviointi](ominaisuus-03.md) | 1 | |
+| [Yhteenveto](ominaisuus-04.md) | 3 | |
+
 
 # Testauksen vaatimukset (Testing requirements)
 
