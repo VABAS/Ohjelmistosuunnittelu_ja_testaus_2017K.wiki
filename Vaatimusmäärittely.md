@@ -126,10 +126,10 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Työn syöttäminen](ominaisuus-01.md) | 2 | |
-| [Työn katselu](ominaisuus-02.md) | 2 | |
-| [Arviointi](ominaisuus-03.md) | 1 | |
-| [Yhteenveto](ominaisuus-04.md) | 3 | |
+| [Työn syöttäminen](Työn syöttäminen) | 2 | |
+| [Työn katselu](Työn katselu) | 2 | |
+| [Arviointi](Arviointi) | 1 | |
+| [Yhteenveto](Yhteenveto) | 3 | |
 
 
 # Testauksen vaatimukset (Testing requirements)
