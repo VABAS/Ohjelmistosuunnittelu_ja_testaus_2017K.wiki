@@ -43,7 +43,7 @@ Kypsyysnäytteen arviointi, joka suoritetaan siihen nimetyn henkilön toimesta. 
 Kypsyysnäytteen hyväksytty suoritus sallii arviointiprosessin etenemisen. Hylätty suoritus pakottaa jatkamaan työn työstämistä ja se on syötettävä arviointiin uudelleen kunnes kypsyysnäyte hyväksytään.
 
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys
 
 ...
 
