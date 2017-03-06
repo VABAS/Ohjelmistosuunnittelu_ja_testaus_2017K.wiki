@@ -1,11 +1,11 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus OM0001 (Työn syöttäminen)
 
 * Ominaisuuden vastuuhenkilö: Marko Polo
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Ominaisuus mahdollistaa dokumenttien (töiden) syöttämisen järjestelmään. Työ lisätään jossain tuetussa muodossa ja muunnetaan PDF-muotoon järjestelmän toimesta. 
 
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
