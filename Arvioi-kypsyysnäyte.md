@@ -27,9 +27,7 @@ Kypsyysnäytteen arviointi, joka suoritetaan siihen nimetyn henkilön toimesta. 
  1. Ohjaaja nostaa työn arviointiin
  2. Järjestelmä ilmoittaa kypsyysnäytteen arvioijalle.
  3. Kypsyysnäytteen arvioija merkitsee kypsyysnäytteen hyväksytyksi tai hylätyksi
- 4.
-    1. Järjestelmä sallii työn etenemisen arvioinnissa.
-    2. Järjestelmä pudottaa työn takaisin työstöön.
+ 4. Järjestelmä sallii työn etenemisen arvioinnissa tai pudottaa työn takaisin työstöön.
  5. Järjestelmä ilmoittaa tuloksesta opiskelijalle ja ohjaajalle.
 
 
