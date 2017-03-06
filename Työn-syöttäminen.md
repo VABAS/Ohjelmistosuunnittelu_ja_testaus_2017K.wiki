@@ -1,6 +1,6 @@
 # Ominaisuus OM0001 (Työn syöttäminen)
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
+* Ominaisuuden vastuuhenkilö: **XXXXX**
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
@@ -16,12 +16,6 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
 
 
-### Mahdolliset käyttäjätarinat (User Storys)
-
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
-
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
 ![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
@@ -29,13 +23,14 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjän on syötettävä otsikko tiedostolle
+* Käyttäjän on voitava halutessaan syöttää kuvaus tiedostolle
+
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* PDF-generoinnin on toimittava ainakin pdf-, doc-, docx- ja odt-formaateista
+
 
 ### Ominaisuuteen liittyvät rajaukset
 
