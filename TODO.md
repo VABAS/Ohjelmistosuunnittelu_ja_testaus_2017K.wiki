@@ -5,4 +5,4 @@
 - [ ] Ominaisuudet
 - [ ] Käyttötapauskuvaukset 5/7
 - [ ] Linkitykset
-- [ ] Asiakasprofiilit
+- [ ] Asiakasprofiilit 0/X
