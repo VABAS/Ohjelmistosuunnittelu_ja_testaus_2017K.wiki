@@ -32,6 +32,7 @@
   - [ ] Vertainen
   - [ ] Tilaaja
 - [x] Prototyyppi
-- [x] Vaatimukset
+- [ ] Vaatimukset
   - [x] Toiminnalliset
   - [x] Ei-toiminnalliset
+  - [ ] Vaatimusten taulukointi
