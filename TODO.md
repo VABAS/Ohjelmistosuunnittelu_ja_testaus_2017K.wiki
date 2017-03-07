@@ -3,6 +3,6 @@
 **Status C**
 
 - [ ] Ominaisuudet
-- [ ] Käyttötapauskuvaukset
+- [ ] Käyttötapauskuvaukset 5/7
 - [ ] Linkitykset
 - [ ] Asiakasprofiilit
