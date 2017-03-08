@@ -72,49 +72,55 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
- * Opiskelija voi vaihtaa arvioinnissa olevaa versiota jos ohjaaja ei ole nostanut työtä arviointiin
- * Työn ohjaaja (käyttäjätili) voi
-   * pudottaa työn pois arvioinnista
-   * nostaa sen arviointiin
- * Työtä ei voi nostaa arviointiin, jos kypsyysnäytettä ei ole merkitty tehdyksi
- * Työn ohjaaja voi kutsua arvioijan
-   * järjestelmän käyttäjätunnusten perusteella
-   * sähköpostiosoitteen perusteella
- * Työn ohjaaja voi asettaa arvioinneille takarajan
- * Arvioija voi tarkastella työtä myös käyttäjäkohtaisen linkin takaa ilman autentikointia
- * Arvioija voi arvioida työn myös käyttäjäkohtaisen linkin takaa ilman autentikointia
- * Arvioinnin voi tallentaa luonnoksena
- * Arvioija ei voi muuttaa arviota kun se on tallennettu valmistuneeksi
- * Työn ohjaaja voi tarkastella arvioinnin edistymistä arvioijakohtaisesti
- * Ohjaaja voi koostaa arvioinnin kun kaikki arvioijat ovat arvostellee työn
- * Opiskelija saa ilmoituksen arvioinnin valmistumisesta sähköpostitse
+| Id | Vaatimuksen kuvaus |
+|:--|:--|
+| REQ001 | Opiskelija voi vaihtaa arvioinnissa olevaa versiota jos ohjaaja ei ole nostanut työtä arviointiin |
+| REQ002 | Työn ohjaaja (käyttäjätili) voi pudottaa työn pois arvioinnista |
+| REQ003 | Työn ohjaaja (käyttäjätili) voi nostaa työn arviointiin |
+| REQ004 | Työtä ei voi nostaa arviointiin, jos kypsyysnäytettä ei ole merkitty tehdyksi |
+| REQ005 | Työn ohjaaja voi kutsua arvioijan järjestelmän käyttäjätunnusten perusteella |
+| REQ006 | Työn ohjaaja voi kutsua arvioijan sähköpostiosoitteen perusteella |
+| REQ007 | Työn ohjaaja voi asettaa arvioinneille takarajan |
+| REQ008 | Arvioija voi tarkastella työtä myös käyttäjäkohtaisen linkin takaa ilman autentikointia |
+| REQ009 | Arvioija voi arvioida työn myös käyttäjäkohtaisen linkin takaa ilman autentikointia |
+| REQ010 | Arvioinnin voi tallentaa luonnoksena |
+| REQ011 | Arvioija ei voi muuttaa arviota kun se on tallennettu valmistuneeksi |
+| REQ012 | Työn ohjaaja voi tarkastella arvioinnin edistymistä arvioijakohtaisesti |
+| REQ013 | Ohjaaja voi koostaa arvioinnin kun kaikki arvioijat ovat arvostellee työn |
+| REQ014 | Opiskelija saa ilmoituksen arvioinnin valmistumisesta sähköpostitse |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
- * Arvioinnissa voi olla kerrallaan yksi versio
- * Opiskelija näkee arvioinnin tilana kesken/arviointi tehty/arvosana annettu kun työ on syötetty arviointiin
- * Arvioijien minimi määrä määritellään palvelun konfiguraatiossa
- * Arvioijien maksimi määrä määritellään palvelun konfiguraatiossa
- * Arvioijien täsmällinen määrä on määriteltävissä työkohtaisesti
- * Arviointiasteikko määritellään palvelun konfiguraatiossa
- * Arviointikriteerit määritellään palvelun konfiguraatiossa
- * Arvioinnin osa-alueet määritellään palvelun konfiguraatiossa
- * Arvioinnin painotukset määritellään palvelun konfiguraatiossa
+| Id | Vaatimuksen kuvaus |
+|:--|:--|
+| REQ015 | Arvioinnissa voi olla kerrallaan yksi versio |
+| REQ016 | Opiskelija näkee arvioinnin tilana kesken/arviointi tehty/arvosana annettu kun työ on syötetty arviointiin |
+| REQ017 | Arvioijien minimi määrä määritellään palvelun konfiguraatiossa |
+| REQ018 | Arvioijien maksimi määrä määritellään palvelun konfiguraatiossa |
+| REQ019 | Arvioijien täsmällinen määrä on määriteltävissä työkohtaisesti |
+| REQ020 | Arviointiasteikko määritellään palvelun konfiguraatiossa |
+| REQ021 | Arviointikriteerit määritellään palvelun konfiguraatiossa |
+| REQ022 | Arvioinnin osa-alueet määritellään palvelun konfiguraatiossa |
+| REQ023 | Arvioinnin painotukset määritellään palvelun konfiguraatiossa |
 
 
 ### Tietoturva?
 
- * Arviointilinkkien on oltava niin satunnaisia, ettei kolmas osapuoli voi niitä arvata
- * Järjestelmän käyttäjätilien salasanojen monimutkaisuusvaatimus on oltava konfiguroitavissa
- * Järjestelmän on osattava tunnistaa ja suodattaa 'bruteforce'-hyökkäykset
- * Käyttäjätili on voitava konfiguroida lukkiutumaan kun salasana arvataan väärin X-kertaa
- * Kaikki palvelun elementit on tarjottava suojatun yhteyden yli
+| Id | Vaatimuksen kuvaus |
+|:--|:--|
+| REQ024 | Arviointilinkkien on oltava niin satunnaisia, ettei kolmas osapuoli voi niitä arvata |
+| REQ025 | Järjestelmän käyttäjätilien salasanojen monimutkaisuusvaatimus on oltava konfiguroitavissa |
+| REQ026 | Järjestelmän on osattava tunnistaa ja suodattaa 'bruteforce'-hyökkäykset |
+| REQ027 | Käyttäjätili on voitava konfiguroida lukkiutumaan kun salasana arvataan väärin X-kertaa |
+| REQ028 | Kaikki palvelun elementit on tarjottava suojatun yhteyden yli |
 
 
 ### Käytettävyys
 
- * Käyttöliittymässä on huomioitava värisokeat
+| Id | Vaatimuksen kuvaus |
+|:--|:--|
+| REQ029 | Käyttöliittymässä on huomioitava värisokeat |
 
 
 ## Palvelu MockUp-prototyyppi
