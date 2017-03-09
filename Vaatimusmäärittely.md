@@ -104,15 +104,15 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 
 | Id | Vaatimuksen kuvaus | Kategoria |
 |:--|:--|:--|
-| REQ015 | Arvioinnissa voi olla kerrallaan yksi versio | ... |
+| REQ015 | Arvioinnissa voi olla kerrallaan yksi versio | Yleinen |
 | REQ016 | Opiskelija näkee arvioinnin tilana kesken/arviointi tehty/arvosana annettu kun työ on syötetty arviointiin | ... |
-| REQ017 | Arvioijien minimi määrä määritellään palvelun konfiguraatiossa | ... |
-| REQ018 | Arvioijien maksimi määrä määritellään palvelun konfiguraatiossa | ... |
-| REQ019 | Arvioijien täsmällinen määrä on määriteltävissä työkohtaisesti | ... |
-| REQ020 | Arviointiasteikko määritellään palvelun konfiguraatiossa | ... |
-| REQ021 | Arviointikriteerit määritellään palvelun konfiguraatiossa | ... |
-| REQ022 | Arvioinnin osa-alueet määritellään palvelun konfiguraatiossa | ... |
-| REQ023 | Arvioinnin painotukset määritellään palvelun konfiguraatiossa | ... |
+| REQ017 | Arvioijien minimi määrä määritellään palvelun konfiguraatiossa | Yleinen  |
+| REQ018 | Arvioijien maksimi määrä määritellään palvelun konfiguraatiossa | Yleinen  |
+| REQ019 | Arvioijien täsmällinen määrä on määriteltävissä työkohtaisesti | Yleinen  |
+| REQ020 | Arviointiasteikko määritellään palvelun konfiguraatiossa | Yleinen  |
+| REQ021 | Arviointikriteerit määritellään palvelun konfiguraatiossa | Yleinen  |
+| REQ022 | Arvioinnin osa-alueet määritellään palvelun konfiguraatiossa | Yleinen  |
+| REQ023 | Arvioinnin painotukset määritellään palvelun konfiguraatiossa | Yleinen  |
 | REQ024 | Arviointilinkkien on oltava niin satunnaisia, ettei kolmas osapuoli voi niitä arvata | Tietoturva |
 | REQ025 | Järjestelmän käyttäjätilien salasanojen monimutkaisuusvaatimus on oltava konfiguroitavissa | Tietoturva |
 | REQ026 | Järjestelmän on osattava tunnistaa ja suodattaa 'bruteforce'-hyökkäykset | Tietoturva |
