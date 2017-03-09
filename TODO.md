@@ -17,9 +17,12 @@
   - [x] Koosta arviointi
 - [ ] Linkitykset
 - [ ] Asiakasprofiilit
-  - [ ] 1
-  - [ ] 2
-  - [ ] 3
+  - [x] 1
+  - [x] 2
+  - [x] 3
+  - [ ] 4
+  - [ ] 5
+  - [ ] 6
 - [ ] Testitapaukset
 - [ ] Testauksen vaatimukset
 - [ ] Sidoryhmäkartta
