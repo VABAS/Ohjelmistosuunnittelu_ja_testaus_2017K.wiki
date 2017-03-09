@@ -12,7 +12,7 @@
   - [x] Arvioi kypsyysnäyte
   - [x] Palauta työ työstöön
   - [x] Kutsu arvioijat
-  - [ ] Tee arviointi
+  - [x] Tee arviointi
   - [ ] Ohjaa arviointia
   - [ ] Koosta arviointi
 - [ ] Linkitykset
