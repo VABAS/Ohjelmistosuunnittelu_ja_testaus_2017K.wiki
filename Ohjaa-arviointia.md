@@ -1,4 +1,4 @@
-
+Ohjaajat voivat käyttää arvioinnin ohjaamiseen omia työkalujaan.
 
 ## Kuva
 
