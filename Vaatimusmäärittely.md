@@ -44,6 +44,9 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 * [Asiakasprofiili 1](Asiakasprofiili1)
 * [Asiakasprofiili 2](Asiakasprofiili2)
 * [Asiakasprofiili 3](Asiakasprofiili3)
+* [Asiakasprofiili 4](Asiakasprofiili4)
+* [Asiakasprofiili 5](Asiakasprofiili5)
+* [Asiakasprofiili 6](Asiakasprofiili6)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
