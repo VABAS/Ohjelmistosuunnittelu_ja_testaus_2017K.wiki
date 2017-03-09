@@ -116,7 +116,7 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 | Ominaisuus | Prioriteetti | Muuta |
-| :-: | :-: | :-: |
+| :-- | :-- | :-- |
 | [Arviointi](Arviointi) | 1 | |
 | [Työn syöttäminen](Työn syöttäminen) | 2 | |
 | [Työn katselu](Työn katselu) | 2 | |
