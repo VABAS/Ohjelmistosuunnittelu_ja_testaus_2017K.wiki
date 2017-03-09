@@ -58,8 +58,11 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 #### Opiskelijan asiakaspolku
 ![](https://github.com/VABAS/Ohjelmistosuunnittelu_ja_testaus_2017K/blob/master/customer_journey_student.png)
 
-#### Ohjaajan asiakaspolku
+#### Ohjaajan #1 asiakaspolku
 ![](https://github.com/VABAS/Ohjelmistosuunnittelu_ja_testaus_2017K/blob/master/customer_journey_directing-teacher.png)
+
+#### Ohjaajan #2, vertaisen ja tilaajan asiakaspolku
+![](https://github.com/VABAS/Ohjelmistosuunnittelu_ja_testaus_2017K/blob/master/customer_journey_rest.png)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
