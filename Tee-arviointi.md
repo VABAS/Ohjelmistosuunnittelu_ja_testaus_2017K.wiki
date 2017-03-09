@@ -25,17 +25,20 @@ Arvioija tekee arviointinsa annetulle pohjalle. Arviointi voidaan tallentaa luon
 
 ### Käyttötapauksen kuvaus
 
-...
+ 1. Arvioija lukee/silmäilee työn odkumentin
+ 2. Arvioija täyttää arviointilomakkeen
+ 3. Arvioija lähettää arviointilomakkeen (P1)
+ 4. Arvioija näkee yhteenvedon arvioinnistaan
 
 
 ### Poikkeukset
  
-...
+ * P1 Järjestelmä ilmoittaa käyttäjälle, että kaikkia kohtia ei ole täytetty
 
 	
 ### Lopputulos
 
-...
+Arviointi tallentuu työlle ja arviointiprosessi sulkeutuu kyseisen arvioijan osalta. Arviotaan voi katsella tallentamisen jälkeenkin. 
 
 
 ### Käyttötiheys
