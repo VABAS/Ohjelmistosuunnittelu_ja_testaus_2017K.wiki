@@ -15,7 +15,7 @@
   - [x] Tee arviointi
   - [x] Ohjaa arviointia
   - [x] Koosta arviointi
-- [ ] Linkitykset
+- [x] Linkitykset
 - [ ] Asiakasprofiilit
   - [x] 1
   - [x] 2
@@ -25,15 +25,15 @@
   - [ ] 6
 - [ ] Testitapaukset
 - [ ] Testauksen vaatimukset
-- [ ] Sidoryhmäkartta
+- [x] Sidoryhmäkartta
   - [x] Yhdistelmäkartta
-  - [ ] Sidosryhmään ryhmien suhteet tuotteeseen
-- [ ] Erittele palvelupolut
-  - [ ] Opiskelija
-  - [ ] Ohjaaja 1
-  - [ ] Ohjaaja 2
-  - [ ] Vertainen
-  - [ ] Tilaaja
+  - [x] Sidosryhmään ryhmien suhteet tuotteeseen
+- [x] Erittele palvelupolut
+  - [x] Opiskelija
+  - [x] Ohjaaja 1
+  - [x] Ohjaaja 2
+  - [x] Vertainen
+  - [x] Tilaaja
 - [x] Prototyyppi
 - [x] Vaatimukset
   - [x] Toiminnalliset
