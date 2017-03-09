@@ -90,35 +90,23 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-| Id | Vaatimuksen kuvaus |
-|:--|:--|
-| REQ015 | Arvioinnissa voi olla kerrallaan yksi versio |
-| REQ016 | Opiskelija näkee arvioinnin tilana kesken/arviointi tehty/arvosana annettu kun työ on syötetty arviointiin |
-| REQ017 | Arvioijien minimi määrä määritellään palvelun konfiguraatiossa |
-| REQ018 | Arvioijien maksimi määrä määritellään palvelun konfiguraatiossa |
-| REQ019 | Arvioijien täsmällinen määrä on määriteltävissä työkohtaisesti |
-| REQ020 | Arviointiasteikko määritellään palvelun konfiguraatiossa |
-| REQ021 | Arviointikriteerit määritellään palvelun konfiguraatiossa |
-| REQ022 | Arvioinnin osa-alueet määritellään palvelun konfiguraatiossa |
-| REQ023 | Arvioinnin painotukset määritellään palvelun konfiguraatiossa |
-
-
-### Tietoturva?
-
-| Id | Vaatimuksen kuvaus |
-|:--|:--|
-| REQ024 | Arviointilinkkien on oltava niin satunnaisia, ettei kolmas osapuoli voi niitä arvata |
-| REQ025 | Järjestelmän käyttäjätilien salasanojen monimutkaisuusvaatimus on oltava konfiguroitavissa |
-| REQ026 | Järjestelmän on osattava tunnistaa ja suodattaa 'bruteforce'-hyökkäykset |
-| REQ027 | Käyttäjätili on voitava konfiguroida lukkiutumaan kun salasana arvataan väärin X-kertaa |
-| REQ028 | Kaikki palvelun elementit on tarjottava suojatun yhteyden yli |
-
-
-### Käytettävyys
-
-| Id | Vaatimuksen kuvaus |
-|:--|:--|
-| REQ029 | Käyttöliittymässä on huomioitava värisokeat |
+| Id | Vaatimuksen kuvaus | Kategoria |
+|:--|:--|:--|
+| REQ015 | Arvioinnissa voi olla kerrallaan yksi versio | ... |
+| REQ016 | Opiskelija näkee arvioinnin tilana kesken/arviointi tehty/arvosana annettu kun työ on syötetty arviointiin | ... |
+| REQ017 | Arvioijien minimi määrä määritellään palvelun konfiguraatiossa | ... |
+| REQ018 | Arvioijien maksimi määrä määritellään palvelun konfiguraatiossa | ... |
+| REQ019 | Arvioijien täsmällinen määrä on määriteltävissä työkohtaisesti | ... |
+| REQ020 | Arviointiasteikko määritellään palvelun konfiguraatiossa | ... |
+| REQ021 | Arviointikriteerit määritellään palvelun konfiguraatiossa | ... |
+| REQ022 | Arvioinnin osa-alueet määritellään palvelun konfiguraatiossa | ... |
+| REQ023 | Arvioinnin painotukset määritellään palvelun konfiguraatiossa | ... |
+| REQ024 | Arviointilinkkien on oltava niin satunnaisia, ettei kolmas osapuoli voi niitä arvata | Tietoturva |
+| REQ025 | Järjestelmän käyttäjätilien salasanojen monimutkaisuusvaatimus on oltava konfiguroitavissa | Tietoturva |
+| REQ026 | Järjestelmän on osattava tunnistaa ja suodattaa 'bruteforce'-hyökkäykset | Tietoturva |
+| REQ027 | Käyttäjätili on voitava konfiguroida lukkiutumaan kun salasana arvataan väärin X-kertaa | Tietoturva |
+| REQ028 | Kaikki palvelun elementit on tarjottava suojatun yhteyden yli | Tietoturva |
+| REQ029 | Käyttöliittymässä on huomioitava värisokeat | Käytettävyys |
 
 
 ## Palvelu MockUp-prototyyppi
