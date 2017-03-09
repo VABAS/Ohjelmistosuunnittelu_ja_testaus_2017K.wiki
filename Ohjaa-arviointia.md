@@ -12,7 +12,6 @@
 	
 ### Käyttäjäroolit
 
-* Opiskelija: Oikeus nähdä nähdä omat ohjausviestit.
 * Ohjaaja 1: Oikeus käyttää ohjaustyökaluja.
 * Ohjaaja 2: Oikeus käyttää ohjaustyökaluja.
 
@@ -34,7 +33,7 @@
 	
 ### Lopputulos
 
-Ohjausviestit näkyvät ohjattavan laatikossa, jossa hän voi lukea niitä ja reagoida niihin tarvittavalla tavalla (esim. [lähettää pyydetyn työn](Syötä työ arviointiin)).
+Ohjausviestit näkyvät ohjattavan laatikossa, jossa hän voi lukea niitä ja reagoida niihin tarvittavalla tavalla.
 
 
 ### Käyttötiheys
