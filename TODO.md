@@ -7,14 +7,14 @@
   - [ ] Työn katselu
   - [ ] Arviointi
   - [ ] Yhteenveto
-- [ ] Käyttötapauskuvaukset
+- [x] Käyttötapauskuvaukset
   - [x] Syötä työ arviointiin
   - [x] Arvioi kypsyysnäyte
   - [x] Palauta työ työstöön
   - [x] Kutsu arvioijat
   - [x] Tee arviointi
-  - [ ] Ohjaa arviointia
-  - [ ] Koosta arviointi
+  - [x] Ohjaa arviointia
+  - [x] Koosta arviointi
 - [ ] Linkitykset
 - [ ] Asiakasprofiilit
   - [ ] 1
