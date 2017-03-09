@@ -105,7 +105,7 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 | Id | Vaatimuksen kuvaus | Kategoria |
 |:--|:--|:--|
 | REQ015 | Arvioinnissa voi olla kerrallaan yksi versio | Yleinen |
-| REQ016 | Opiskelija näkee arvioinnin tilana kesken/arviointi tehty/arvosana annettu kun työ on syötetty arviointiin | ... |
+| REQ016 | Opiskelija näkee arvioinnin tilana kesken/arviointi tehty/arvosana annettu kun työ on syötetty arviointiin | Yleinen  |
 | REQ017 | Arvioijien minimi määrä määritellään palvelun konfiguraatiossa | Yleinen  |
 | REQ018 | Arvioijien maksimi määrä määritellään palvelun konfiguraatiossa | Yleinen  |
 | REQ019 | Arvioijien täsmällinen määrä on määriteltävissä työkohtaisesti | Yleinen  |
