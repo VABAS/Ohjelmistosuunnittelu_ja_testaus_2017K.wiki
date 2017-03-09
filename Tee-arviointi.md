@@ -21,7 +21,7 @@ Arvioija tekee arviointinsa annetulle pohjalle. Arviointi voidaan tallentaa luon
 
 ### Esitiedot/ehdot
 
-* Työ on syötetty arviointiin ja kypsyysnäte on hyhväksytty.
+* Työ on syötetty arviointiin ja kypsyysnäte on hyväksytty.
 
 ### Käyttötapauksen kuvaus
 
