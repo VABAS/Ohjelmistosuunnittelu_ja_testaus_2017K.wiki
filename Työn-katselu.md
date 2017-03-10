@@ -1,4 +1,4 @@
-# Ominaisuus OM0003
+# Ominaisuus OM0003 (Työn katselu)
 
 * __Ominaisuuden vastuuhenkilö:__ XXXXXXXXXX
 * __Status:__ Ehdotus
