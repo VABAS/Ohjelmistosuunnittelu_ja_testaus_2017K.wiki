@@ -1,6 +1,6 @@
 # Ominaisuus OM0002 (Työn syöttäminen)
 
-* __Ominaisuuden vastuuhenkilö:__ XXXXX
+* __Ominaisuuden vastuuhenkilö:__ XXXXXXXXXX
 * __Status:__ Ehdotus
 
 ### Kuvaus
