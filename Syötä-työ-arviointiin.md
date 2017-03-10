@@ -18,6 +18,8 @@ Käyttäjä syöttää uuden version työstään arviointin.
 
 ### Esitiedot/ehdot
 
+* Työstä on ladattuna järjestelmään versio.
+
 
 ### Käyttötapauksen kuvaus
 
