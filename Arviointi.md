@@ -1,4 +1,4 @@
-# Ominaisuus OM0001
+# Ominaisuus OM0001 (Arviointi)
 
 * __Ominaisuuden vastuuhenkilö:__ XXXXXXXXXX
 * __Status:__ Ehdotus
