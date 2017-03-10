@@ -3,9 +3,9 @@
 **Status C**
 
 - [ ] Ominaisuudet
-  - [ ] Työn syöttäminen
+  - [x] Työn syöttäminen
   - [ ] Työn katselu
-  - [ ] Arviointi
+  - [x] Arviointi
   - [ ] Yhteenveto
 - [x] Käyttötapauskuvaukset
   - [x] Syötä työ arviointiin
