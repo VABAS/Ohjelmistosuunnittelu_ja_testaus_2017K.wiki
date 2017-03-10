@@ -1,7 +1,7 @@
 # Ominaisuus OM0001 (Työn syöttäminen)
 
-* Ominaisuuden vastuuhenkilö: **XXXXX**
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* __Ominaisuuden vastuuhenkilö:__ XXXXX
+* __Status:__ Ehdotus
 
 ### Kuvaus
 
@@ -39,13 +39,3 @@ Ominaisuus mahdollistaa dokumenttien (töiden) syöttämisen järjestelmään. T
 | [Testitapaus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Vaatimus REQ001 |  |
 | [Testitapaus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
 | [Testitapaus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-
-
-###  Aikataulu
-
-| Status | |
-|:----:|:----:|
-| Hyväksytty/ Hylätty | - |
-
-
-
