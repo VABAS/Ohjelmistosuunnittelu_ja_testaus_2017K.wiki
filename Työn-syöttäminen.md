@@ -1,4 +1,4 @@
-# Ominaisuus OM0001 (Työn syöttäminen)
+# Ominaisuus OM0002 (Työn syöttäminen)
 
 * __Ominaisuuden vastuuhenkilö:__ XXXXX
 * __Status:__ Ehdotus
