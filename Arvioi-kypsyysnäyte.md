@@ -46,8 +46,7 @@ Kypsyysnäytteen hyväksytty suoritus sallii arviointiprosessin etenemisen. Hyl�
 ...
 
 
-# Lähde
+### Muuta
 
-Tämä wiki-dokumentin runko pohjautuu [Julkisenhallinnon suosituksiin](http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173)
+...
 
-Kiitokset alkuperäisen tekijöille!
