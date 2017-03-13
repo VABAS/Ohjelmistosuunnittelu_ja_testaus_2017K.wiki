@@ -6,7 +6,7 @@ Arvioija tekee arviointinsa annetulle pohjalle. Arviointi voidaan tallentaa luon
 
 
 * **Laatija:** Jesse Siekkinen
-* **Päiväys:** 9.3.2017
+* **Päiväys:** 13.3.2017
 * **Versio:** 1.0.0
 * **Prosessi:** Arviointiprosessi
 	
