@@ -7,12 +7,12 @@ Arvioija tekee arviointinsa annetulle pohjalle. Arviointi voidaan tallentaa luon
 
 * **Laatija:** Jesse Siekkinen
 * **Päiväys:** 9.3.2017
-* **Versio:** 1.1.0
+* **Versio:** 1.0.0
 * **Prosessi:** Arviointiprosessi
 	
 ### Käyttäjäroolit
 
-* Opiskelija: Oikeus nähdä arvioinnin suppea tila.
+* Opiskelija: Oikeus nähdä arvioinnin suppea tila ja tehdä itsearviointi.
 * Ohjaaja 1: Oikeus nähdä työ ja arvioida se. Oikeus nähdä arvioinnin tila.
 * Ohjaaja 2: Oikeus nähdä työ ja arvioida se.
 * Toimeksiantaja: Oikeus nähdä työ ja arvioida se.
