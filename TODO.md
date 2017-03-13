@@ -1,11 +1,11 @@
 # TODO-lista
 
-**Status C**
+**Status C** (6.3.)
 
 - [ ] Ominaisuudet
+  - [x] Arviointi
   - [x] Työn syöttäminen
   - [ ] Työn katselu
-  - [x] Arviointi
   - [ ] Yhteenveto
 - [x] Käyttötapauskuvaukset
   - [x] Syötä työ arviointiin
@@ -16,13 +16,13 @@
   - [x] Ohjaa arviointia
   - [x] Koosta arviointi
 - [x] Linkitykset
-- [ ] Asiakasprofiilit
+- [x] Asiakasprofiilit
   - [x] 1
   - [x] 2
   - [x] 3
-  - [ ] 4
-  - [ ] 5
-  - [ ] 6
+  - [x] 4
+  - [x] 5
+  - [x] 6
 - [ ] Testitapaukset
 - [ ] Testauksen vaatimukset
 - [x] Sidoryhmäkartta
