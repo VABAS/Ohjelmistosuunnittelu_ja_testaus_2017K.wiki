@@ -10,9 +10,9 @@
 
 ### Käyttötapaukset (Use Cases)
 
-* [Tee arviointi](Tee arviointi)
-* [Ohjaa arviointia](Ohjaa arviointia)
-* [Koosta arviointi](Koosta arviointi)
+* [Tee arviointi](Tee-arviointi)
+* [Ohjaa arviointia](Ohjaa-arviointia)
+* [Koosta arviointi](Koosta-arviointi)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
