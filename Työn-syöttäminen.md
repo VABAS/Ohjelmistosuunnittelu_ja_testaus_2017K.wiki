@@ -10,7 +10,7 @@ Ominaisuus mahdollistaa dokumenttien (töiden) syöttämisen järjestelmään. T
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-* [Syötä työ arviointiin](Syötä työ arviointiin)
+* [Syötä työ arviointiin](Syötä-työ-arviointiin)
 
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
