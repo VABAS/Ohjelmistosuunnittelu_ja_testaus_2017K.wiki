@@ -27,29 +27,29 @@
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Työn ohjaaja voi kutsua arvioijan järjestelmän käyttäjätunnusten perusteella
-* Työn ohjaaja voi kutsua arvioijan sähköpostiosoitteen perusteella
-* Työn ohjaaja voi asettaa arvioinneille takarajan
-* Arvioija voi tarkastella työtä myös käyttäjäkohtaisen linkin takaa ilman autentikointia
-* Arvioija voi arvioida työn myös käyttäjäkohtaisen linkin takaa ilman autentikointia
-* Arvioinnin voi tallentaa luonnoksena
-* Arvioija ei voi muuttaa arviota kun se on tallennettu valmistuneeksi
-* Työn ohjaaja voi tarkastella arvioinnin edistymistä arvioijakohtaisesti
-* Ohjaaja voi koostaa arvioinnin kun kaikki arvioijat ovat arvostellee työn
-* Opiskelija saa ilmoituksen arvioinnin valmistumisesta sähköpostitse
+* REQ005 Työn ohjaaja voi kutsua arvioijan järjestelmän käyttäjätunnusten perusteella
+* REQ006 Työn ohjaaja voi kutsua arvioijan sähköpostiosoitteen perusteella
+* REQ007 Työn ohjaaja voi asettaa arvioinneille takarajan
+* REQ008 Arvioija voi tarkastella työtä myös käyttäjäkohtaisen linkin takaa ilman autentikointia
+* REQ009 Arvioija voi arvioida työn myös käyttäjäkohtaisen linkin takaa ilman autentikointia
+* REQ010 Arvioinnin voi tallentaa luonnoksena
+* REQ011 Arvioija ei voi muuttaa arviota kun se on tallennettu valmistuneeksi
+* REQ012 Työn ohjaaja voi tarkastella arvioinnin edistymistä arvioijakohtaisesti
+* REQ013 Ohjaaja voi koostaa arvioinnin kun kaikki arvioijat ovat arvostellee työn
+* REQ014 Opiskelija saa ilmoituksen arvioinnin valmistumisesta sähköpostitse
 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Arvioinnissa voi olla kerrallaan yksi versio
-* Opiskelija näkee arvioinnin tilana kesken/arviointi tehty/arvosana annettu kun työ on syötetty arviointiin 
-* Arvioijien minimi määrä määritellään palvelun konfiguraatiossa
-* Arvioijien maksimi määrä määritellään palvelun konfiguraatiossa
-* Arvioijien täsmällinen määrä on määriteltävissä työkohtaisesti
-* Arviointiasteikko määritellään palvelun konfiguraatiossa
-* Arviointikriteerit määritellään palvelun konfiguraatiossa
-* Arvioinnin osa-alueet määritellään palvelun konfiguraatiossa
-* Arvioinnin painotukset määritellään palvelun konfiguraatiossa
+* REQ015 Arvioinnissa voi olla kerrallaan yksi versio
+* REQ016 Opiskelija näkee arvioinnin tilana kesken/arviointi tehty/arvosana annettu kun työ on syötetty arviointiin 
+* REQ017 Arvioijien minimi määrä määritellään palvelun konfiguraatiossa
+* REQ018 Arvioijien maksimi määrä määritellään palvelun konfiguraatiossa
+* REQ018 Arvioijien täsmällinen määrä on määriteltävissä työkohtaisesti
+* REQ020 Arviointiasteikko määritellään palvelun konfiguraatiossa
+* REQ021 Arviointikriteerit määritellään palvelun konfiguraatiossa
+* REQ022 Arvioinnin osa-alueet määritellään palvelun konfiguraatiossa
+* REQ023 Arvioinnin painotukset määritellään palvelun konfiguraatiossa
 
 
 ### Ominaisuuteen liittyvät rajaukset
