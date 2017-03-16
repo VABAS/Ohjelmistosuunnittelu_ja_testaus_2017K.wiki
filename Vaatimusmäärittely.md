@@ -137,10 +137,10 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 
 # Testauksen vaatimukset (Testing requirements)
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:--|:--|:--|:--|
-| TT0001| [Version lataaminen epäonnistuu, jos työ on nostettu arviointiin (REQ001)](REQ001-TT0001) | | | 
-| TT0002| [Työn arviointiin nostaminen epäonnistuu, jos tiedostoa ei ole ladattu (REQ003)](REQ003-TT0002) | | | 
-| TT0003| [Arviointi epänonnistuu jos takaraja on ohitettu (REQ007)](REQ007-TT0003) | | | 
-| TT0004| [Arvioinnin koostaminen ei ole mahdollista jos arviointi on kesken (REQ013)](REQ013-TT0004) | | | 
-| TT0005| [Järjestelmä lähettää sähköpostin kun arviointi on valmistunut (REQ014)](REQ014-TT0005) | | | 
+| TT0001| [Version lataaminen epäonnistuu, jos työ on nostettu arviointiin (REQ001)](REQ001-TT0001) |
+| TT0002| [Työn arviointiin nostaminen epäonnistuu, jos tiedostoa ei ole ladattu (REQ003)](REQ003-TT0002) |
+| TT0003| [Arviointi epänonnistuu jos takaraja on ohitettu (REQ007)](REQ007-TT0003) |
+| TT0004| [Arvioinnin koostaminen ei ole mahdollista jos arviointi on kesken (REQ013)](REQ013-TT0004) |
+| TT0005| [Järjestelmä lähettää sähköpostin kun arviointi on valmistunut (REQ014)](REQ014-TT0005) |
