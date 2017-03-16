@@ -70,13 +70,13 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-* [Syötä työ arviointiin](Syötä työ arviointiin)
-* [Arvioi kypsyysnäyte](Arvioi kypsyysnäyte)
-* [Palauta työ työstöön](Palauta työ työstöön)
-* [Kutsu arvioijat](Kutsu arvioijat)
-* [Tee arviointi](Tee arviointi)
-* [Ohjaa arviointia](Ohjaa arviointia)
-* [Koosta arviointi](Koosta arviointi)
+* [Syötä työ arviointiin](Syötä-työ-arviointiin)
+* [Arvioi kypsyysnäyte](Arvioi-kypsyysnäyte)
+* [Palauta työ työstöön](Palauta-työ-työstöön)
+* [Kutsu arvioijat](Kutsu-arvioijat)
+* [Tee arviointi](Tee-arviointi)
+* [Ohjaa arviointia](Ohjaa-arviointia)
+* [Koosta arviointi](Koosta-arviointi)
 
 ![](https://github.com/VABAS/Ohjelmistosuunnittelu_ja_testaus_2017K/blob/master/use_case.png)
 
