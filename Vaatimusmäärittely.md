@@ -145,4 +145,4 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 | TT0002| [Työn arviointiin nostaminen epäonnistuu, jos tiedostoa ei ole ladattu (REQ003)](REQ003-TT0002) | Testattavuus |  | 
 | TT0003| [Arviointi epänonnistuu jos takaraja on ohitettu (REQ007)](REQ007-TT0003) | Testattavuus |  | 
 | TT0004| [Arvioinnin koostaminen ei ole mahdollista jos arviointi on kesken (REQ013)](REQ013-TT0004) | Testattavuus |  | 
-| TT0005| [Järjestelmä lähettää sähköpostin kun arviointi on valmistunut (REQ014)](REQ014-TT0005)? | Testattavuus |  | 
+| TT0005| [Järjestelmä lähettää sähköpostin kun arviointi on valmistunut (REQ014)](REQ014-TT0005) | Testattavuus |  | 
