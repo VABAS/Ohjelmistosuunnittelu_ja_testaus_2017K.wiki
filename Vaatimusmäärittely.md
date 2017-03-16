@@ -140,9 +140,9 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 ### Testattavuus
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
+|:--|:--|:--|:--|
+| TT0001| [Version lataaminen epäonnistuu, jos työ on nostettu arviointiin (REQ001)](REQ001-TT0001) | Testattavuus |  | 
+| TT0002| [Työn arviointiin nostaminen epäonnistuu, jos tiedostoa ei ole ladattu (REQ003)][REQ003-TT0002 | Testattavuus |  | 
+| TT0003| [Arviointi epänonnistuu jos takaraja on ohitettu (REQ007)](REQ007-TT0003) | Testattavuus |  | 
+| TT0004| [Arvioinnin koostaminen ei ole mahdollista jos kaikkia arviointeja ei ole annettu (REQ013)](REQ013-TT0004) | Testattavuus |  | 
+| TT0005| [Järjestelmä lähettää sähköpostin kun arviointi on valmistunut (REQ014)](REQ014-TT0005)? | Testattavuus |  | 
