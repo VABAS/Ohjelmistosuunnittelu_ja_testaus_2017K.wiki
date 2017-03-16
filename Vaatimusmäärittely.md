@@ -130,8 +130,8 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 | Ominaisuus | Prioriteetti | Muuta |
 | :-- | :-- | :-- |
 | [Arviointi](Arviointi) | 1 | |
-| [Työn syöttäminen](Työn syöttäminen) | 2 | |
-| [Työn katselu](Työn katselu) | 2 | |
+| [Työn syöttäminen](Työn-syöttäminen) | 2 | |
+| [Työn katselu](Työn-katselu) | 2 | |
 | [Yhteenveto](Yhteenveto) | 3 | |
 
 
