@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-...
+Arviointi on järjestelmän keskeisimpiä ominaisuuksia sillä sitä käyttävät jossain vaiheessa lähes kaikki käyttäjät ja roolit. Se mahdollistaa arvioinnin antamisen jokaisella kerralla samaa vakioitua pohjaa käyttäen.
 
 
 ### Käyttötapaukset (Use Cases)
@@ -61,12 +61,7 @@
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 1  |  |
-| [Testitapaus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-| [Testitapaus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 2 |  |
-| [Testitapaus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Vaatimus REQ001 |  |
-| [Testitapaus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-| [Testitapaus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-
+| [TT0002](REQ003-TT0002)  |   |  |
+| [TT0003](REQ007-TT0003)  |  |  |
 
 
