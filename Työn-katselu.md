@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-...
+Työn katselu on tärkeä arviointiin liittyvä ominaisuus. Arviointi muuttuu tönköksi jos tämä ominaisuus toimii ainoastaan järjestelmän ulkopuolella. Ominaisuutta käyttävät (toivottavasti...) kaikki arvioijat ennen arvioinnin tekemistä.
 
 
 ### Käyttötapaukset (Use Cases)
@@ -15,7 +15,8 @@
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-...
+* Kaikille katselijoille näytetään työn versiotiedot
+
 
 ### Käyttöliittymänäkymä/mock
 
@@ -24,10 +25,13 @@
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-...
+* REQ008 Arvioija voi tarkastella työtä myös käyttäjäkohtaisen linkin takaa ilman autentikointia
+
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+
 ...
+
 
 ### Ominaisuuteen liittyvät rajaukset
 
@@ -38,9 +42,4 @@
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 1  |  |
-| [Testitapaus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-| [Testitapaus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 2 |  |
-| [Testitapaus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Vaatimus REQ001 |  |
-| [Testitapaus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-| [Testitapaus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
+| ... | ... | ... |
