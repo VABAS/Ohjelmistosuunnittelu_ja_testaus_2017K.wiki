@@ -18,6 +18,7 @@ Arviointi on järjestelmän keskeisimpiä ominaisuuksia sillä sitä käyttävä
 ### Alustavat käyttäjätarinat (User Storys)
 
 * Ohjaajat haluavat nähdä arvioinnin tilan selkeästi yhdellä vilkaisulla
+* Työn tekijä (oppilas) näkee työn tilan suppeasti
 
 
 ### Käyttöliittymänäkymä/mock
