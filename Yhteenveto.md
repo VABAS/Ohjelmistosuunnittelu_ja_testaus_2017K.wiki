@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-...
+Yhteenveto on käyttöviittymällinen ominaisuus, joka toimii työkalun kirjautumisen jälkeisenä lskeutumissivuna. Yhteenvedossa näytetään lyhyesti (eli yhteenveto WOW) tietoa prosesseista joissa käyttäjä on mukana.
 
 
 ### Käyttötapaukset (Use Cases)
@@ -15,7 +15,10 @@
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-...
+* Työn tekijä haluaa nähdä tekemiensä töiden arvioiden tilan yhteenvedossa.
+* Työn tekijä haluaa nähdä pyydetyt dokumentit yhteenvedossa.
+* Ohjaaja haluaa, että dokumenttipyynnön kommentti näkyy heti yhteenvedossa ohjattavalle.
+
 
 ### Käyttöliittymänäkymä/mock
 
@@ -27,7 +30,10 @@
 ...
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
-...
+
+* REQ016 Opiskelija näkee arvioinnin tilana kesken/arviointi tehty/arvosana annettu kun työ on syötetty arviointiin
+* REQ029 Käyttöliittymässä on huomioitava värisokeat
+
 
 ### Ominaisuuteen liittyvät rajaukset
 
@@ -38,9 +44,4 @@
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 1  |  |
-| [Testitapaus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-| [Testitapaus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 2 |  |
-| [Testitapaus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Vaatimus REQ001 |  |
-| [Testitapaus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-| [Testitapaus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
+| ... | ... | ... |
