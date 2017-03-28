@@ -50,19 +50,23 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-![Sidosryhmäkuva](https://github.com/VABAS/Ohjelmistosuunnittelu_ja_testaus_2017K/blob/master/sidosryhma.png)
+[[https://github.com/VABAS/Ohjelmistosuunnittelu_ja_testaus_2017K/blob/master/sidosryhma.png]]
+
+## Sekvenssikaavio
+
+[[https://github.com/VABAS/Ohjelmistosuunnittelu_ja_testaus_2017K/blob/master/sekvenssikaavio.png]]
 
 ## Asiakaspolku (Customer Journey)
 [Yhdistetyt asiakaspolut](https://raw.githubusercontent.com/VABAS/Ohjelmistosuunnittelu_ja_testaus_2017K/master/customer_journey.png)
 
 #### Opiskelijan asiakaspolku
-![](https://github.com/VABAS/Ohjelmistosuunnittelu_ja_testaus_2017K/blob/master/customer_journey_student.png)
+[[https://github.com/VABAS/Ohjelmistosuunnittelu_ja_testaus_2017K/blob/master/customer_journey_student.png]]
 
 #### Ohjaajan #1 asiakaspolku
-![](https://github.com/VABAS/Ohjelmistosuunnittelu_ja_testaus_2017K/blob/master/customer_journey_directing-teacher.png)
+[[https://github.com/VABAS/Ohjelmistosuunnittelu_ja_testaus_2017K/blob/master/customer_journey_directing-teacher.png]]
 
 #### Ohjaajan #2, vertaisen ja tilaajan asiakaspolku
-![](https://github.com/VABAS/Ohjelmistosuunnittelu_ja_testaus_2017K/blob/master/customer_journey_rest.png)
+[[https://github.com/VABAS/Ohjelmistosuunnittelu_ja_testaus_2017K/blob/master/customer_journey_rest.png]]
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
@@ -78,7 +82,7 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 * [Ohjaa arviointia](Ohjaa-arviointia)
 * [Koosta arviointi](Koosta-arviointi)
 
-![](https://github.com/VABAS/Ohjelmistosuunnittelu_ja_testaus_2017K/blob/master/use_case.png)
+[[https://github.com/VABAS/Ohjelmistosuunnittelu_ja_testaus_2017K/blob/master/use_case.png]]
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
