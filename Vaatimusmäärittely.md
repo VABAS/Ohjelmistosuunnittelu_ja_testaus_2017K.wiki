@@ -54,7 +54,7 @@ järjestelmään jolloin järjestelmä siirtyy esiarviointitilaan. Ohjaaja palau
 
 ## Sekvenssikaavio
 
-[[https://github.com/VABAS/Ohjelmistosuunnittelu_ja_testaus_2017K/blob/master/sekvenssikaavio.png]]
+[[https://github.com/VABAS/Ohjelmistosuunnittelu_ja_testaus_2017K/blob/master/sekvenssikaavio-uml.png]]
 
 ## Asiakaspolku (Customer Journey)
 [Yhdistetyt asiakaspolut](https://raw.githubusercontent.com/VABAS/Ohjelmistosuunnittelu_ja_testaus_2017K/master/customer_journey.png)
