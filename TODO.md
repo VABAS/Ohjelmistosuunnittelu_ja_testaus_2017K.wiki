@@ -2,11 +2,11 @@
 
 **Status C** (6.3.)
 
-- [ ] Ominaisuudet
+- [x] Ominaisuudet
   - [x] Arviointi
   - [x] Työn syöttäminen
-  - [ ] Työn katselu
-  - [ ] Yhteenveto
+  - [x] Työn katselu
+  - [x] Yhteenveto
 - [x] Käyttötapauskuvaukset
   - [x] Syötä työ arviointiin
   - [x] Arvioi kypsyysnäyte
@@ -23,9 +23,9 @@
   - [x] 4
   - [x] 5
   - [x] 6
-- [ ] Testitapaukset
-- [ ] Testauksen vaatimukset
+- [x] Testitapaukset
 - [x] Sidoryhmäkartta
+- [x] Sekvenssikaavio
   - [x] Yhdistelmäkartta
   - [x] Sidosryhmään ryhmien suhteet tuotteeseen
 - [x] Erittele palvelupolut
